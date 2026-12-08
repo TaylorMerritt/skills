@@ -22,4 +22,4 @@ To vendor a skill into another repository, copy it from a release tag (`v1.0.0`,
 
 ## Licenses
 
-Everything here is under the MIT license in `LICENSE`, except `frontend-design`, which adapts Anthropic's skill under the Apache License 2.0; its `NOTICE.md` says what changed.
+Everything here is under the MIT license in `LICENSE`, except `frontend-design`, which adapts OpenAI's `frontend-skill` under the Apache License 2.0; its `NOTICE.md` says what changed.
