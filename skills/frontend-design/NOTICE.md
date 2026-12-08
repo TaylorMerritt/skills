@@ -1,0 +1,1 @@
+Adapted from Anthropic's `frontend-design` skill (https://github.com/anthropics/skills/tree/main/skills/frontend-design), under the Apache License 2.0 in `LICENSE.txt`. Taylor Merritt rewrote `SKILL.md` and added `agents/openai.yaml`.

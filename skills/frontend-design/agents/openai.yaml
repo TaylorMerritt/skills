@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Design"
+  short_description: "Design visually strong websites, apps, and interfaces"
+  default_prompt: "Use $frontend-design to establish the visual, structural, and interaction direction for this interface, then implement and verify it responsively."
