@@ -1,0 +1,6 @@
+interface:
+  display_name: "Gherkin"
+  short_description: "Write Gherkin acceptance criteria and E2E scenarios"
+  default_prompt: "Use $gherkin to write or refactor these acceptance criteria or BDD scenarios around observable business behavior."
+policy:
+  allow_implicit_invocation: true
