@@ -1,1 +1,0 @@
-Adapted from OpenAI's `frontend-skill` (https://github.com/openai/skills/tree/82d2c5b/skills/.curated/frontend-skill), under the Apache License 2.0 in `LICENSE.txt`. Taylor Merritt renamed it to `frontend-design`, broadened its description, replaced "Beautiful Defaults" with "Resolve Open Design Direction" and "Visually Led Page Defaults", and added "Implement and Verify".
